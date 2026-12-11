@@ -1,0 +1,238 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reader Menu — Paper</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'paper-cream': '#F4F0E6',
+        'paper-grey': '#E5E2E1',
+        'paper-night': '#1A1A1A',
+        'ink': '#1A1A1A',
+        'light-primary': '#1A1A1A',
+        'light-on-primary': '#F4F0E6',
+        'light-primary-container': '#E8E4DA',
+        'light-on-primary-container': '#1A1A1A',
+        'light-secondary': '#5A5854',
+        'light-on-secondary': '#F4F0E6',
+        'light-secondary-container': '#EFECE4',
+        'light-on-secondary-container': '#1A1A1A',
+        'light-background': '#F4F0E6',
+        'light-on-background': '#1A1A1A',
+        'light-surface': '#F4F0E6',
+        'light-surface-container-lowest': '#FAF8F2',
+        'light-surface-container-low': '#EFECE4',
+        'light-surface-container': '#E8E4DA',
+        'light-surface-container-high': '#DFDBD0',
+        'light-on-surface': '#1A1A1A',
+        'light-on-surface-variant': '#5A5854',
+        'light-outline': '#1A1A1A',
+        'light-outline-variant': '#C8C4BA',
+        'light-inverse-surface': '#1A1A1A',
+        'light-inverse-on-surface': '#F4F0E6',
+        'dark-primary': '#F4F0E6',
+        'dark-on-primary': '#1A1A1A',
+        'dark-primary-container': '#2C2C2A',
+        'dark-on-primary-container': '#F4F0E6',
+        'dark-secondary': '#AEABA2',
+        'dark-on-secondary': '#1A1A1A',
+        'dark-secondary-container': '#242422',
+        'dark-on-secondary-container': '#E6E2D8',
+        'dark-background': '#1A1A1A',
+        'dark-on-background': '#F4F0E6',
+        'dark-surface': '#1A1A1A',
+        'dark-surface-container-lowest': '#141414',
+        'dark-surface-container-low': '#222220',
+        'dark-surface-container': '#2C2C2A',
+        'dark-surface-container-high': '#363634',
+        'dark-on-surface': '#F4F0E6',
+        'dark-on-surface-variant': '#B8B4AA',
+        'dark-outline': '#F4F0E6',
+        'dark-outline-variant': '#444340',
+        'dark-inverse-surface': '#F4F0E6',
+        'dark-inverse-on-surface': '#1A1A1A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Literata"', 'sans-serif'],
+        'headline': ['"Literata"', 'sans-serif'],
+        'prose': ['"Literata"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'prose-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'prose-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'metric-mono': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'instant': '0ms',
+      },
+      transitionDelay: {
+        'instant': '0ms',
+      },
+      transitionTimingFunction: {
+        'instant': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&amp;family=PT+Sans:wght@400;700&amp;family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    input[type="range"].paper-slider { -webkit-appearance: none; appearance: none; height: 2px; background: #1A1A1A; outline: none; }
+    input[type="range"].paper-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; border-radius: 9999px; background: #F4F0E6; border: 2px solid #1A1A1A; cursor: pointer; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Underlying Reading Text Preview (Top) -->
+    <div class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md opacity-45 select-none" aria-hidden="true">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">In Praise of Shadows</span>
+        <span class="font-mono text-metric-mono text-light-on-surface-variant tabular-nums" data-design-text-token="metric-mono">42 / 218</span>
+      </div>
+      <p class="font-prose text-prose-lg text-light-on-surface text-pretty" data-design-text-token="prose-lg">
+        Paper, we are told, was invented in China; yet when we hold a sheet of native parchment beside a glossy Western page, we feel at once a quiet difference in the way light rests upon it.
+      </p>
+      <p class="font-prose text-prose-lg text-light-on-surface text-pretty" data-design-text-token="prose-lg">
+        A glazed surface turns every ray back toward the eye, sharp and hurried. Unbleached fibre, by contrast, drinks the light in gently.
+      </p>
+    </div>
+
+    <!-- Minimal Reader Menu Overlay -->
+    <section aria-label="Reader display controls" class="bg-light-surface border-t border-light-outline px-page-margin pt-gutter-md pb-gutter-lg flex flex-col gap-gutter-md">
+      <!-- Overlay Header -->
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h1 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Display &amp; Type</h1>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close reader menu" class="inline-flex items-center justify-center w-11 h-11 bg-light-surface text-light-on-surface border border-light-outline rounded-xs hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-outline">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Font Size -->
+      <div class="flex items-center justify-between gap-gutter-md">
+        <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Font size</span>
+        <div class="flex items-center border border-light-outline rounded-xs">
+          <button type="button" aria-label="Decrease font size" class="min-w-[44px] min-h-[44px] px-gutter-md border-r border-light-outline font-prose text-body-md text-light-on-surface hover:bg-light-surface-container-low">
+            <span data-design-text-token="body-md">A-</span>
+          </button>
+          <span class="px-gutter-md font-mono text-metric-mono text-light-on-surface tabular-nums" data-design-text-token="metric-mono">18 pt</span>
+          <button type="button" aria-label="Increase font size" class="min-w-[44px] min-h-[44px] px-gutter-md border-l border-light-outline font-prose text-prose-lg text-light-on-surface hover:bg-light-surface-container-low">
+            <span data-design-text-token="prose-lg">A+</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Font Choice -->
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Typeface</span>
+        <div class="grid grid-cols-3 border border-light-outline rounded-xs divide-x divide-light-outline">
+          <button type="button" aria-pressed="true" class="min-h-[44px] bg-light-primary text-light-on-primary font-prose text-body-md">
+            <span data-design-text-token="body-md">Literata</span>
+          </button>
+          <button type="button" aria-pressed="false" class="min-h-[44px] bg-light-surface text-light-on-surface font-prose text-body-md hover:bg-light-surface-container-low">
+            <span data-design-text-token="body-md">Source Serif</span>
+          </button>
+          <button type="button" aria-pressed="false" class="min-h-[44px] bg-light-surface text-light-on-surface font-body text-body-md hover:bg-light-surface-container-low">
+            <span data-design-text-token="body-md">PT Sans</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Margin Width -->
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Margins</span>
+        <div class="grid grid-cols-3 border border-light-outline rounded-xs divide-x divide-light-outline">
+          <button type="button" aria-pressed="false" class="min-h-[44px] bg-light-surface text-light-on-surface font-body text-body-md hover:bg-light-surface-container-low">
+            <span data-design-text-token="body-md">Narrow</span>
+          </button>
+          <button type="button" aria-pressed="true" class="min-h-[44px] bg-light-primary text-light-on-primary font-body text-body-md">
+            <span data-design-text-token="body-md">Balanced</span>
+          </button>
+          <button type="button" aria-pressed="false" class="min-h-[44px] bg-light-surface text-light-on-surface font-body text-body-md hover:bg-light-surface-container-low">
+            <span data-design-text-token="body-md">Wide</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Brightness Slider -->
+      <!-- COMPONENT: slider-continuous -->
+      <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-xs pt-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Brightness</span>
+          <span data-design-text-token="metric-mono" class="font-mono text-metric-mono text-light-on-surface-variant tabular-nums">65%</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm py-gutter-xs">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">brightness_low</span>
+          <input type="range" min="0" max="100" value="65" step="1" class="paper-slider w-full">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">brightness_high</span>
+        </div>
+      </label>
+
+      <!-- Warmth Slider -->
+      <!-- COMPONENT: slider-continuous -->
+      <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Warmth</span>
+          <span data-design-text-token="metric-mono" class="font-mono text-metric-mono text-light-on-surface-variant tabular-nums">80%</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm py-gutter-xs">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">contrast</span>
+          <input type="range" min="0" max="100" value="80" step="1" class="paper-slider w-full">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">wb_incandescent</span>
+        </div>
+      </label>
+
+      <!-- Paper Mode Toggle -->
+      <div class="border-t border-light-outline-variant pt-gutter-md">
+        <!-- COMPONENT: toggle-label -->
+        <div data-component-id="toggle-label" data-component-type="toggle" data-component-variant="with-label" class="flex items-center justify-between gap-gutter-md py-gutter-xs">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Paper Mode</span>
+          <button type="button" role="switch" aria-checked="true" aria-label="Paper Mode" class="relative inline-flex items-center justify-end w-12 h-7 p-1 bg-light-primary border border-light-outline rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-outline">
+            <span class="block w-5 h-5 bg-light-on-primary rounded-full"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+</body></html>

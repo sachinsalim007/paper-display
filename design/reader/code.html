@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reader — Paper</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'paper-cream': '#F4F0E6',
+        'paper-grey': '#E5E2E1',
+        'paper-night': '#1A1A1A',
+        'ink': '#1A1A1A',
+        'light-primary': '#1A1A1A',
+        'light-on-primary': '#F4F0E6',
+        'light-primary-container': '#E8E4DA',
+        'light-on-primary-container': '#1A1A1A',
+        'light-secondary': '#5A5854',
+        'light-on-secondary': '#F4F0E6',
+        'light-secondary-container': '#EFECE4',
+        'light-on-secondary-container': '#1A1A1A',
+        'light-background': '#F4F0E6',
+        'light-on-background': '#1A1A1A',
+        'light-surface': '#F4F0E6',
+        'light-surface-container-lowest': '#FAF8F2',
+        'light-surface-container-low': '#EFECE4',
+        'light-surface-container': '#E8E4DA',
+        'light-surface-container-high': '#DFDBD0',
+        'light-on-surface': '#1A1A1A',
+        'light-on-surface-variant': '#5A5854',
+        'light-outline': '#1A1A1A',
+        'light-outline-variant': '#C8C4BA',
+        'light-inverse-surface': '#1A1A1A',
+        'light-inverse-on-surface': '#F4F0E6',
+        'dark-primary': '#F4F0E6',
+        'dark-on-primary': '#1A1A1A',
+        'dark-primary-container': '#2C2C2A',
+        'dark-on-primary-container': '#F4F0E6',
+        'dark-secondary': '#AEABA2',
+        'dark-on-secondary': '#1A1A1A',
+        'dark-secondary-container': '#242422',
+        'dark-on-secondary-container': '#E6E2D8',
+        'dark-background': '#1A1A1A',
+        'dark-on-background': '#F4F0E6',
+        'dark-surface': '#1A1A1A',
+        'dark-surface-container-lowest': '#141414',
+        'dark-surface-container-low': '#222220',
+        'dark-surface-container': '#2C2C2A',
+        'dark-surface-container-high': '#363634',
+        'dark-on-surface': '#F4F0E6',
+        'dark-on-surface-variant': '#B8B4AA',
+        'dark-outline': '#F4F0E6',
+        'dark-outline-variant': '#444340',
+        'dark-inverse-surface': '#F4F0E6',
+        'dark-inverse-on-surface': '#1A1A1A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Literata"', 'sans-serif'],
+        'headline': ['"Literata"', 'sans-serif'],
+        'prose': ['"Literata"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'prose-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'prose-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'metric-mono': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'instant': '0ms',
+      },
+      transitionDelay: {
+        'instant': '0ms',
+      },
+      transitionTimingFunction: {
+        'instant': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&amp;family=PT+Sans:wght@400;700&amp;family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-prose antialiased">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col justify-between px-page-margin pt-gutter-xl pb-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Book Text Content -->
+    <main class="flex-1 flex flex-col gap-gutter-lg max-w-prose">
+      <header class="pb-gutter-sm">
+        <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Chapter IV</span>
+        <h1 class="font-headline text-headline-lg-mobile text-light-on-surface mt-gutter-xs" data-design-text-token="headline-lg-mobile">Of Paper &amp; Shadow</h1>
+      </header>
+
+      <article id="reader-page" class="flex flex-col gap-gutter-md">
+        <p class="font-prose text-prose-lg text-light-on-surface text-pretty" data-design-text-token="prose-lg">
+          Paper, we are told, was invented in China; yet when we hold a sheet of native parchment beside a glossy Western page, we feel at once a quiet difference in the way light rests upon it.
+        </p>
+        <p class="font-prose text-prose-lg text-light-on-surface text-pretty" data-design-text-token="prose-lg">
+          A glazed surface turns every ray back toward the eye, sharp and hurried. Unbleached fibre, by contrast, drinks the light in gently, like the first snow falling across a courtyard at dusk.
+        </p>
+        <p class="font-prose text-prose-lg text-light-on-surface text-pretty" data-design-text-token="prose-lg">
+          When we read by a north window in the late afternoon, the ink does not gleam. It settles into the grain of the page, steady and unhurried, asking nothing of the reader except attention.
+        </p>
+        <p class="font-prose text-prose-lg text-light-on-surface text-pretty" data-design-text-token="prose-lg">
+          Perhaps beauty in reading resides not in brightness, but in the softness of contrast—the meeting of warm paper and quiet charcoal.
+        </p>
+      </article>
+    </main>
+
+    <!-- Invisible Tap Zones for Previous / Menu / Next -->
+    <div class="fixed inset-0 z-10 max-w-md mx-auto grid grid-cols-12 pointer-events-none">
+      <button type="button" id="tap-prev" aria-label="Previous page" class="col-span-3 h-full pointer-events-auto bg-transparent focus-visible:ring-2 focus-visible:ring-light-outline"></button>
+      <button type="button" id="tap-menu" aria-label="Open reader menu" class="col-span-6 h-full pointer-events-auto bg-transparent focus-visible:ring-2 focus-visible:ring-light-outline"></button>
+      <button type="button" id="tap-next" aria-label="Next page" class="col-span-3 h-full pointer-events-auto bg-transparent focus-visible:ring-2 focus-visible:ring-light-outline"></button>
+    </div>
+
+    <!-- Minimal Bottom Footer -->
+    <footer class="pt-gutter-lg border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+      <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">IV · Of Paper &amp; Shadow</span>
+      <span id="page-indicator" class="font-mono text-metric-mono text-light-on-surface-variant tabular-nums" data-design-text-token="metric-mono">42 / 218</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var page = 42;
+      var total = 218;
+      var indicator = document.getElementById('page-indicator');
+      var prev = document.getElementById('tap-prev');
+      var next = document.getElementById('tap-next');
+      if (prev) {
+        prev.addEventListener('click', function () {
+          if (page > 1) {
+            page -= 1;
+            indicator.textContent = page + ' / ' + total;
+          }
+        });
+      }
+      if (next) {
+        next.addEventListener('click', function () {
+          if (page < total) {
+            page += 1;
+            indicator.textContent = page + ' / ' + total;
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

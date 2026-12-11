@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library — Paper</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'paper-cream': '#F4F0E6',
+        'paper-grey': '#E5E2E1',
+        'paper-night': '#1A1A1A',
+        'ink': '#1A1A1A',
+        'light-primary': '#1A1A1A',
+        'light-on-primary': '#F4F0E6',
+        'light-primary-container': '#E8E4DA',
+        'light-on-primary-container': '#1A1A1A',
+        'light-secondary': '#5A5854',
+        'light-on-secondary': '#F4F0E6',
+        'light-secondary-container': '#EFECE4',
+        'light-on-secondary-container': '#1A1A1A',
+        'light-background': '#F4F0E6',
+        'light-on-background': '#1A1A1A',
+        'light-surface': '#F4F0E6',
+        'light-surface-container-lowest': '#FAF8F2',
+        'light-surface-container-low': '#EFECE4',
+        'light-surface-container': '#E8E4DA',
+        'light-surface-container-high': '#DFDBD0',
+        'light-on-surface': '#1A1A1A',
+        'light-on-surface-variant': '#5A5854',
+        'light-outline': '#1A1A1A',
+        'light-outline-variant': '#C8C4BA',
+        'light-inverse-surface': '#1A1A1A',
+        'light-inverse-on-surface': '#F4F0E6',
+        'dark-primary': '#F4F0E6',
+        'dark-on-primary': '#1A1A1A',
+        'dark-primary-container': '#2C2C2A',
+        'dark-on-primary-container': '#F4F0E6',
+        'dark-secondary': '#AEABA2',
+        'dark-on-secondary': '#1A1A1A',
+        'dark-secondary-container': '#242422',
+        'dark-on-secondary-container': '#E6E2D8',
+        'dark-background': '#1A1A1A',
+        'dark-on-background': '#F4F0E6',
+        'dark-surface': '#1A1A1A',
+        'dark-surface-container-lowest': '#141414',
+        'dark-surface-container-low': '#222220',
+        'dark-surface-container': '#2C2C2A',
+        'dark-surface-container-high': '#363634',
+        'dark-on-surface': '#F4F0E6',
+        'dark-on-surface-variant': '#B8B4AA',
+        'dark-outline': '#F4F0E6',
+        'dark-outline-variant': '#444340',
+        'dark-inverse-surface': '#F4F0E6',
+        'dark-inverse-on-surface': '#1A1A1A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Literata"', 'sans-serif'],
+        'headline': ['"Literata"', 'sans-serif'],
+        'prose': ['"Literata"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'prose-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'prose-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'metric-mono': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'instant': '0ms',
+      },
+      transitionDelay: {
+        'instant': '0ms',
+      },
+      transitionTimingFunction: {
+        'instant': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&amp;family=PT+Sans:wght@400;700&amp;family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between border-b border-light-outline-variant">
+      <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Paper</h1>
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search library" class="inline-flex items-center justify-center w-11 h-11 bg-light-surface text-light-on-surface border border-light-outline rounded-xs hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-outline">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- Continue Reading Strip -->
+      <section aria-label="Continue reading">
+        <div class="border border-light-outline bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Continue reading</span>
+            <span class="font-mono text-metric-mono text-light-on-surface-variant tabular-nums" data-design-text-token="metric-mono">42%</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">In Praise of Shadows</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Jun&#39;ichirō Tanizaki · Chapter IV</p>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+          <!-- Thin progress line -->
+          <div class="w-full h-1 bg-light-outline-variant mt-gutter-xs" role="progressbar" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100" aria-label="Reading progress">
+            <div class="h-full bg-light-primary w-[42%]"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Book Grid -->
+      <section aria-label="All books" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Your shelf</h2>
+          <span class="font-mono text-metric-mono text-light-on-surface-variant tabular-nums" data-design-text-token="metric-mono">4 books</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Book 1 -->
+          <article class="flex flex-col gap-gutter-sm">
+            <div class="border border-light-outline bg-light-surface-container-lowest aspect-[3/4] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrChosZTLByuoVJXN5tjfg7mK63PMGyyA9eQ9DXLnT17A1-qJbGciA2vcnAUcsh-GHViUubJO1SXcFKm3eRLWzUOta-3dSlRca5xnpgWy5oHMGt6a6u04lV4mfxDDjuxEz2ob8S7Rhy5RZgH2Scyv8o7lKrH0JPqb5WrPRTN19xXuUmlfqozwe8vvSTNWurMCXenYsHn4yp20wbeVRskDi4ZTVJG3Bmq9JWFcN0XfWWkx_6-JlOFMgtVnxhmwAuienphTm46" alt="Dithered monochrome cover for In Praise of Shadows" class="w-full h-full object-cover grayscale contrast-125">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-prose text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">In Praise of Shadows</h3>
+              <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Jun&#39;ichirō Tanizaki</p>
+            </div>
+          </article>
+
+          <!-- Book 2 -->
+          <article class="flex flex-col gap-gutter-sm">
+            <div class="border border-light-outline bg-light-surface-container-lowest aspect-[3/4] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-iZgpA0ob5OEdz2y_J_1MxMTQbt-BTz8mRhtuhBIgBlYlKw6p3ZTaIPMFg75OIL2vclSgaRhJDE7dp_UWOjKsaB0oNSIc7MjBKPbVtVVaesIU0Cjt_qZp5Ce8-8GoQvTaJee-ol8Ggrye3NUxVe5zG4qhx726Al9Ooe9Rqoq0avmIfm9dyLi_z3iOtQSudxKSlju0iaS5xq85hlFjL_EHSGN8XUxgDUQZwb5ZtQyqYbKXyg1y" alt="Dithered monochrome cover for Walden" class="w-full h-full object-cover grayscale contrast-125">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-prose text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">Walden</h3>
+              <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Henry David Thoreau</p>
+            </div>
+          </article>
+
+          <!-- Book 3 -->
+          <article class="flex flex-col gap-gutter-sm">
+            <div class="border border-light-outline bg-light-surface-container-lowest aspect-[3/4] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDw1nMSfLEAs7DL2chIwreZW3M2SNr8qntquuqWzaH1L2_00fv5qC3pqjMgrm9BCF2ukxAS4NXTzhWF4F-0wiNF1vclGBdegBhxuDgL1mhq778ZVSeqnbYVeegflVeYZA_LiUveZQxyerjIvp76pvG4RIht2u163sEFqxNDvK8ZrzaOvsNXTU-mG0AE1e7S3WTv0Lu-gX7w_tXW2WuThI98aQ_QKCv5gbSVYsfywCwM86PbEnit4-ehkmQ_rxjt98I" alt="Dithered monochrome cover for Invisible Cities" class="w-full h-full object-cover grayscale contrast-125">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-prose text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">Invisible Cities</h3>
+              <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Italo Calvino</p>
+            </div>
+          </article>
+
+          <!-- Book 4 -->
+          <article class="flex flex-col gap-gutter-sm">
+            <div class="border border-light-outline bg-light-surface-container-lowest aspect-[3/4] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjil43Sjjon5Vy2mZMCiC-jGyY8ZiqZSg9J9HeGR1sLDMBZgfkgWXVrvRWRcS8GgopxdAsAZdF7kSU0NV9PeZTXxTglTC1i6Hr-c-BV9DfWAg73jr5tcpiBmZwmuvGSnO3nkze4Bb4f39wtCIXsbTc4s0Prrv3u_4H_zBGaNjB6iU14j4xTqVX9c0Csn-B3gEbgDelAQHgft7w-_SzvpkqG2rxzhVar4jLVBgV0Ork8yaQ9T5_YNwXLQpv" alt="Dithered monochrome cover for The Pillow Book" class="w-full h-full object-cover grayscale contrast-125">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-prose text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">The Pillow Book</h3>
+              <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sei Shōnagon</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="Primary" class="sticky bottom-0 z-20 bg-light-surface border-t border-light-outline-variant">
+      <ul class="grid grid-cols-4">
+        <li>
+          <a href="../library/Library.html" aria-current="page" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-light-outline -mt-[1px] text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span class="font-body text-label-md" data-design-text-token="label-md">Library</span>
+          </a>
+        </li>
+        <li>
+          <a href="#notes" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+            <span class="font-body text-label-md" data-design-text-token="label-md">Notes</span>
+          </a>
+        </li>
+        <li>
+          <a href="../paper-proof/PaperProof.html" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+            <span class="font-body text-label-md" data-design-text-token="label-md">Paper Proof</span>
+          </a>
+        </li>
+        <li>
+          <a href="../paper-mode-settings/PaperModeSettings.html" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+            <span class="font-body text-label-md" data-design-text-token="label-md">Settings</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+
+</body></html>

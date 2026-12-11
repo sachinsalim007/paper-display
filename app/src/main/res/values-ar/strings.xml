@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ورق</string>
+    <string name="tile_paper_mode">وضع الورق</string>
+    <string name="notification_channel_name">مرشح العرض الورقي</string>
+    <string name="notification_title">وضع الورق نشط</string>
+    <string name="notification_body">يعمل المرشح الورقي غير اللامع على تلطيف الشاشة.</string>
+
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_books">الكتب</string>
+    <string name="tab_notes">الملاحظات</string>
+    <string name="tab_proof">الإحصاء</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <string name="action_enable">تفعيل</string>
+    <string name="action_disable">تعطيل</string>
+    <string name="action_skip">تخطي</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save_note">حفظ الملاحظة</string>
+</resources>

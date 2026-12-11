@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Paper</string>
+    <string name="tile_paper_mode">Paper Mode</string>
+    <string name="notification_channel_name">Paper Mode Display Filter</string>
+    <string name="notification_title">Paper Mode Active</string>
+    <string name="notification_body">Warm matte paper filter is softening your display.</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_books">Books</string>
+    <string name="tab_notes">Notes</string>
+    <string name="tab_proof">Proof</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="action_enable">Enable</string>
+    <string name="action_disable">Disable</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save_note">Save note</string>
+</resources>
